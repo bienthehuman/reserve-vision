@@ -1,7 +1,7 @@
 # Development image for the app, worker and scheduler services.
 # The source is bind-mounted at /app; nothing is copied in.
 # The production image is a separate multi-stage Dockerfile (slice 1.3).
-FROM dunglas/frankenphp:1.13-php8.4-bookworm
+FROM dunglas/frankenphp:1.14-php8.4-bookworm
 
 # gd (JPEG, PNG, WebP) and exif (orientation) are for property photos (slice 4.2).
 RUN install-php-extensions pdo_mysql intl zip bcmath pcntl gd exif \
