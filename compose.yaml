@@ -36,7 +36,7 @@ services:
       start_period: 5s
 
   ssr:
-    image: node:26.13-bookworm-slim
+    image: node:26.14-bookworm-slim
     user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
     working_dir: /app
     command: ["npm", "run", "dev"]
@@ -102,7 +102,7 @@ services:
     restart: unless-stopped
 
   mail:
-    image: axllent/mailpit:v1.33
+    image: axllent/mailpit:v1.34
     ports:
       - "127.0.0.1:${FORWARD_MAILPIT_DASHBOARD_PORT:-8126}:8025"
       - "127.0.0.1:${FORWARD_MAILPIT_PORT:-1126}:1025"
